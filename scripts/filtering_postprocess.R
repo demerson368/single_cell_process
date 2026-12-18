@@ -265,12 +265,12 @@ SaveSeuratRds(seu, file = output)
 
 rscript_path <- file.path(R.home("bin"), "Rscript")
 
-cell_type_script <- "/research/groups/mackgrp/home/demerson/CellTypeEstimate/cte4so.R"
+cell_type_script <- "CellTypeEstimate/cte4so.R"
 
 #db <- Yao_et_al_mouse_format_addendum
 #cf <- Yao_et_al_mouse_format
-print(paste(rscript_path, cell_type_script, ' --rds ',output,' --assay SCT --db ', db,' --cf ', cf,' --sheet ', sheet, '--one_class_split',one_class_split))
-system(paste(rscript_path, cell_type_script, ' --rds ',output,' --assay SCT --db ',db,' --cf ',cf,' --sheet ', sheet,'--one_class_split',one_class_split))
+print(paste(rscript_path, cell_type_script, ' --rds ',output,' --assay SCT --db ', db,' --cf ', cf,' --sheet ', sheet, '--class_split',one_class_split))
+system(paste(rscript_path, cell_type_script, ' --rds ',output,' --assay SCT --db ',db,' --cf ',cf,' --sheet ', sheet,'--class_split',one_class_split))
 
 
 

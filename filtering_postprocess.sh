@@ -1,0 +1,1 @@
+Rscript scripts/filtering_postprocess.R --outs_path PATH_TO_CELL_RANGER_OUTPUT --filtered_file filtered_feature_bc_matrix --raw_file raw_feature_bc_matrix --proj_name FILE_LABEL -db CELL_ANNOTATION_XLSX_FILE --cf CELL_ANNOTATION_XLSX_FILE_LABEL --sheet MARKER_SHEET
